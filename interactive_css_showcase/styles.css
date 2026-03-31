@@ -1,0 +1,224 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* HEADER */
+#demo-header {
+    background-color: #2c3e50;
+    color: #fff;
+    height: 100px;
+    font-size: larger;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 50px;
+}
+
+.neon-text {
+    color: #fff;
+    text-shadow: 0 0 5px #fff, 0 0 10px #fff,
+        0 0 20px #ff00de, 0 0 40px #ff00de, 0 0 80px #ff00de;
+}
+
+/* LAYOUT */
+#dashboard-wrapper {
+    display: flex;
+    height: calc(100vh - 100px);
+}
+
+/* LEFT PANEL */
+#theme-control {
+    width: 300px;
+    background-color: #f8f9fa;
+    border-right: 3px solid #dee2e6;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px;
+}
+
+#theme-control h2 {
+    padding: 20px 0px;
+}
+
+#theme-control button {
+    padding: 20px;
+    background-color: white;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+#theme-control button:hover {
+    border-color: #3498db;
+    background: #f0f7ff;
+}
+
+/* ========================= */
+/* CENTER PANELS (UPDATED)   */
+/* ========================= */
+
+/* container now holds TWO panels */
+#sample-area,
+#static-area {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.4s ease;
+}
+
+/* divider between panels */
+#static-area {
+    border-left: 2px solid #ccc;
+    background: #f4f4f4;
+}
+
+/* editable panel (unchanged behavior) */
+#sample-area {
+    background: #ffffff;
+}
+
+/* shared content layout */
+#content-wrapper,
+.static-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* ONLY editable panel buttons */
+#sample-area button {
+    padding: 10px 25px;
+    border: 3px solid #333;
+    background-color: #eee;
+    border-radius: 8px;
+    transition: 0.4s;
+}
+
+#sample-area button:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+/* STATIC PANEL BUTTONS (separate styling) */
+#static-area button {
+    padding: 10px 25px;
+    border: 2px solid #777;
+    background-color: #ddd;
+    border-radius: 8px;
+}
+
+/* IMAGES */
+#sample-area img,
+#static-area img {
+    max-width: 400px;
+}
+
+/* RIGHT PANEL */
+#css-editor {
+    width: 350px;
+    background: #111;
+    color: #fff;
+    padding: 20px;
+    border-left: 3px solid #333;
+    display: flex;
+    flex-direction: column;
+}
+
+#css-editor h2 {
+    margin-bottom: 10px;
+}
+
+#css-input {
+    flex: 1;
+    width: 100%;
+    background: #0d0d0d;
+    color: #00ffcc;
+    border: none;
+    padding: 15px;
+    font-family: monospace;
+    font-size: 14px;
+    resize: none;
+    outline: none;
+}
+
+/* ========================= */
+/* THEMES (ONLY SAMPLE AREA) */
+/* ========================= */
+
+/* ========================= */
+/* THEMES (APPLY TO BOTH)    */
+/* ========================= */
+
+/* THEME 1 */
+#dashboard-wrapper.theme1 #sample-area,
+#dashboard-wrapper.theme1 #static-area {
+    background-color: #f0f9ff;
+    color: #007acc;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+#dashboard-wrapper.theme1 h1 {
+    color: #007acc;
+}
+
+#dashboard-wrapper.theme1 #content-wrapper,
+#dashboard-wrapper.theme1 .static-wrapper {
+    border: 2px solid #007acc;
+    border-radius: 10px;
+}
+
+/* THEME 2 */
+#dashboard-wrapper.theme2 #sample-area,
+#dashboard-wrapper.theme2 #static-area {
+    background-color: #eed3a9;
+    color: #8b4513;
+    font-family: 'Courier New', monospace;
+}
+
+#dashboard-wrapper.theme2 #content-wrapper,
+#dashboard-wrapper.theme2 .static-wrapper {
+    background-color: #fffaf0;
+    padding: 40px;
+}
+
+/* THEME 3 */
+#dashboard-wrapper.theme3 #sample-area,
+#dashboard-wrapper.theme3 #static-area {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: Georgia, serif;
+}
+
+#dashboard-wrapper.theme3 #content-wrapper,
+#dashboard-wrapper.theme3 .static-wrapper {
+    border: 1px dotted #444;
+}
+
+/* THEME 4 */
+#dashboard-wrapper.theme4 #sample-area,
+#dashboard-wrapper.theme4 #static-area {
+    background-color: #091c29;
+    color: #e8d0ff;
+    font-family: 'Orbitron', sans-serif;
+}
+
+#dashboard-wrapper.theme4 #content-wrapper,
+#dashboard-wrapper.theme4 .static-wrapper {
+    border: 2px solid #ffe0e0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #ff3333;
+}

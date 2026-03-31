@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive CSS Styling Demo</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Inter&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header id="demo-header">
+        <div>Interactive CSS Styling Demo</div>
+    </header>
+
+    <div id="dashboard-wrapper">
+
+        <!-- LEFT PANEL -->
+        <aside id="theme-control">
+            <h2>Theme Library</h2>
+
+            <button id="theme1btn">Modern Blue</button>
+            <button id="theme2btn">Retro Paper</button>
+            <button id="theme3btn">Midnight</button>
+            <button id="theme4btn">Neon Skies</button>
+        </aside>
+
+        <!-- CENTER PREVIEW (Editable) -->
+        <section id="sample-area">
+            <div id="content-wrapper">
+                <h1>Preview Title</h1>
+                <p>Click a theme or edit CSS on the right.</p>
+                <button class="preview-btn">Interactive Button</button>
+                <img src="https://images.pexels.com/photos/2775196/pexels-photo-2775196.jpeg">
+            </div>
+        </section>
+
+
+        <aside id="css-editor">
+            <h2>Live CSS Editor</h2>
+            <textarea id="css-input"></textarea>
+        </aside>
+
+    </div>
+
+    <script src="scripts.js"></script>
+
+</body>
+
+</html>
